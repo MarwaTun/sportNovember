@@ -1,0 +1,25 @@
+<div class="col-lg-12">
+    <div class="widget-next-match">
+        <table class="table custom-table">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Score One</th>
+                    <th>Score Two</th>
+                    <th>Team One</th>
+                    <th>Team Two</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor = "let elt of matchesTab">
+                    <td>{{elt.id}}</td>
+                    <td>{{elt.scoreOne}}</td>
+                    <td>{{elt.scoreTwo}}</td>
+                    <td>{{elt.teamOne}}</td>
+                    <td>{{elt.teamTwo}}</td>
+                </tr> 
+            </tbody>
+        </table>
+    </div>
+
+</div>

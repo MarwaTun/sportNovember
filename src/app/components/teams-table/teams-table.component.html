@@ -1,0 +1,23 @@
+  <div class="col-lg-12">
+            <div class="widget-next-match">
+                <table class="table custom-table">
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Name</th>
+                            <th>Owner</th>
+                            <th>Foundation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor = "let team of teamsTable">
+                            <td>{{team.id}}</td>
+                            <td>{{team.name}}</td>
+                            <td>{{team.owner}}</td>
+                            <td>{{team.foundation}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
